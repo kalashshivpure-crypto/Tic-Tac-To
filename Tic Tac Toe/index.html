@@ -1,0 +1,69 @@
+<!-- Tic Tac Toe - Single File HTML
+     Features:
+     - Play Human vs Human or Human vs Computer (unbeatable AI via Minimax)
+     - Keep score, restart, and choose starting player
+     - Responsive and clean UI
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe</title>
+      <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="card">
+    <header>
+      <h1>Tic Tac Toe</h1>
+      <p class="small">Play vs another player or challenge the computer (unbeatable AI).</p>
+    </header>
+
+    <div class="board-wrap">
+      <div class="left">
+        <div id="board" class="board" aria-label="Tic Tac Toe board"></div>
+        <div class="controls">
+          <button id="restart" class="btn ghost">Restart Game</button>
+          <button id="resetScore" class="btn ghost">Reset Scores</button>
+          <div style="margin-left:auto;display:flex;align-items:center;gap:8px">
+            <div class="small">Turn:</div>
+            <div id="turnIndicator" class="pill small">-</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="score">
+          <div class="row"><strong>Mode</strong>
+            <div class="radio">
+              <label><input type="radio" name="mode" value="pvp" checked> P v P</label>
+              <label><input type="radio" name="mode" value="pvc"> P v C</label>
+            </div>
+          </div>
+
+          <div class="row"><strong>Who starts</strong>
+            <div class="radio">
+              <label><input type="radio" name="start" value="X" checked> X</label>
+              <label><input type="radio" name="start" value="O"> O</label>
+            </div>
+          </div>
+
+          <hr />
+          <div class="row"><span>Player X</span><strong id="scoreX">0</strong></div>
+          <div class="row"><span>Player O</span><strong id="scoreO">0</strong></div>
+          <div class="row"><span>Draws</span><strong id="scoreD">0</strong></div>
+        </div>
+
+        <div style="margin-top:12px" class="small">Tip: In P vs C mode, choose who starts. The computer will play optimally.</div>
+      </div>
+    </div>
+
+    <footer>Demo project for interviews — shows DOM manipulation, game logic and basic AI.</footer>
+  </div>
+
+  <script src="server.js">
+     
+  </script>
+</body>
+</html>
